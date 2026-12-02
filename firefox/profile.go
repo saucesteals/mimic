@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/saucesteals/mimic"
+	"github.com/saucesteals/mimic/v2"
 )
 
 // Platform selects Firefox's default User-Agent.

@@ -8,8 +8,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/saucesteals/mimic"
-	"github.com/saucesteals/mimic/wire"
+	"github.com/saucesteals/mimic/v2"
+	"github.com/saucesteals/mimic/v2/wire"
 )
 
 // Platform selects Safari's TLS profile and default User-Agent.

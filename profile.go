@@ -5,7 +5,7 @@ import (
 	"math"
 	"net/http"
 
-	"github.com/saucesteals/mimic/wire"
+	"github.com/saucesteals/mimic/v2/wire"
 )
 
 // HeaderOrderKey optionally specifies regular-header order for one request.

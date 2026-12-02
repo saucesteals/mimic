@@ -3,7 +3,7 @@ package firefox
 import (
 	tlsx "github.com/saucesteals/tlsx"
 
-	"github.com/saucesteals/mimic/wire"
+	"github.com/saucesteals/mimic/v2/wire"
 )
 
 func clientHello() (*wire.ClientHelloProfile, error) {

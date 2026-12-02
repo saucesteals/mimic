@@ -8,7 +8,7 @@ import (
 
 	tlsx "github.com/saucesteals/tlsx"
 
-	"github.com/saucesteals/mimic/wire"
+	"github.com/saucesteals/mimic/v2/wire"
 )
 
 func clientHello(major int, platform Platform) (*wire.ClientHelloProfile, error) {

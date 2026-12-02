@@ -1,4 +1,4 @@
-module github.com/saucesteals/mimic
+module github.com/saucesteals/mimic/v2
 
 go 1.27.2
 

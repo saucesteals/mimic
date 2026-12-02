@@ -1,25 +1,24 @@
 # Mimic
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/saucesteals/mimic.svg)](https://pkg.go.dev/github.com/saucesteals/mimic)
+[![Go Reference](https://pkg.go.dev/badge/github.com/saucesteals/mimic/v2.svg)](https://pkg.go.dev/github.com/saucesteals/mimic/v2)
 
 Browser impersonation for Go's `net/http`. Chromium, Firefox and Safari profiles
 for TLS, HTTP/2 and request headers, behind a standard `http.RoundTripper`.
 Go's `http.Transport` still owns connection pooling, flow control, retries and
 cancellation. Keep your `http.Client`, cookie jar, middleware and `httptrace`.
 
-[API reference](https://pkg.go.dev/github.com/saucesteals/mimic) · [Usage](#usage) · [Configuration](#configuration)
+[API reference](https://pkg.go.dev/github.com/saucesteals/mimic/v2) · [Usage](#usage) · [Configuration](#configuration)
 
 ## Install
 
 Requires Go 1.27.2 or later.
 
 ```sh
-go get github.com/saucesteals/mimic@v1.1.0-beta.4
+go get github.com/saucesteals/mimic/v2@v2.0.0
 ```
 
-This is a breaking redesign of v1.0.x. The module path is unchanged; migrate
-from `fhttp` to `net/http` and from `TransportOptions` to the profile and
-`mimic.Config` API shown below. Existing applications can stay on v1.0.2.
+From v1.1 betas, add `/v2` to Mimic import paths. From v1.0.x, also switch
+from `fhttp` to `net/http` and replace `TransportOptions` with `mimic.Config`.
 
 ## Usage
 
@@ -31,8 +30,8 @@ package main
 import (
 	"net/http"
 
-	"github.com/saucesteals/mimic"
-	"github.com/saucesteals/mimic/chromium"
+	"github.com/saucesteals/mimic/v2"
+	"github.com/saucesteals/mimic/v2/chromium"
 )
 
 func main() {

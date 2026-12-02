@@ -15,7 +15,7 @@ import (
 
 	tlsx "github.com/saucesteals/tlsx"
 
-	"github.com/saucesteals/mimic/wire"
+	"github.com/saucesteals/mimic/v2/wire"
 )
 
 type requestKey struct{}
